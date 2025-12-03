@@ -1,0 +1,38 @@
+D:\C#\Laboration SQL\Laboration SQL\bin\Debug\net9.0\Laboration SQL.exe
+D:\C#\Laboration SQL\Laboration SQL\bin\Debug\net9.0\Laboration SQL.dll.config
+D:\C#\Laboration SQL\Laboration SQL\bin\Debug\net9.0\Laboration SQL.deps.json
+D:\C#\Laboration SQL\Laboration SQL\bin\Debug\net9.0\Laboration SQL.runtimeconfig.json
+D:\C#\Laboration SQL\Laboration SQL\bin\Debug\net9.0\Laboration SQL.dll
+D:\C#\Laboration SQL\Laboration SQL\bin\Debug\net9.0\Laboration SQL.pdb
+D:\C#\Laboration SQL\Laboration SQL\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+D:\C#\Laboration SQL\Laboration SQL\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\C#\Laboration SQL\Laboration SQL\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\C#\Laboration SQL\Laboration SQL\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+D:\C#\Laboration SQL\Laboration SQL\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+D:\C#\Laboration SQL\Laboration SQL\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\C#\Laboration SQL\Laboration SQL\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+D:\C#\Laboration SQL\Laboration SQL\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\C#\Laboration SQL\Laboration SQL\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+D:\C#\Laboration SQL\Laboration SQL\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+D:\C#\Laboration SQL\Laboration SQL\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+D:\C#\Laboration SQL\Laboration SQL\bin\Debug\net9.0\System.Data.SqlClient.dll
+D:\C#\Laboration SQL\Laboration SQL\bin\Debug\net9.0\System.Diagnostics.EventLog.dll
+D:\C#\Laboration SQL\Laboration SQL\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+D:\C#\Laboration SQL\Laboration SQL\bin\Debug\net9.0\runtimes\win-arm64\native\sni.dll
+D:\C#\Laboration SQL\Laboration SQL\bin\Debug\net9.0\runtimes\win-x64\native\sni.dll
+D:\C#\Laboration SQL\Laboration SQL\bin\Debug\net9.0\runtimes\win-x86\native\sni.dll
+D:\C#\Laboration SQL\Laboration SQL\bin\Debug\net9.0\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+D:\C#\Laboration SQL\Laboration SQL\bin\Debug\net9.0\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+D:\C#\Laboration SQL\Laboration SQL\bin\Debug\net9.0\runtimes\win\lib\net9.0\System.Diagnostics.EventLog.Messages.dll
+D:\C#\Laboration SQL\Laboration SQL\bin\Debug\net9.0\runtimes\win\lib\net9.0\System.Diagnostics.EventLog.dll
+D:\C#\Laboration SQL\Laboration SQL\obj\Debug\net9.0\Laboration SQL.csproj.AssemblyReference.cache
+D:\C#\Laboration SQL\Laboration SQL\obj\Debug\net9.0\Laboration SQL.GeneratedMSBuildEditorConfig.editorconfig
+D:\C#\Laboration SQL\Laboration SQL\obj\Debug\net9.0\Laboration SQL.AssemblyInfoInputs.cache
+D:\C#\Laboration SQL\Laboration SQL\obj\Debug\net9.0\Laboration SQL.AssemblyInfo.cs
+D:\C#\Laboration SQL\Laboration SQL\obj\Debug\net9.0\Laboration SQL.csproj.CoreCompileInputs.cache
+D:\C#\Laboration SQL\Laboration SQL\obj\Debug\net9.0\Laborati.4F272933.Up2Date
+D:\C#\Laboration SQL\Laboration SQL\obj\Debug\net9.0\Laboration SQL.dll
+D:\C#\Laboration SQL\Laboration SQL\obj\Debug\net9.0\refint\Laboration SQL.dll
+D:\C#\Laboration SQL\Laboration SQL\obj\Debug\net9.0\Laboration SQL.pdb
+D:\C#\Laboration SQL\Laboration SQL\obj\Debug\net9.0\Laboration SQL.genruntimeconfig.cache
+D:\C#\Laboration SQL\Laboration SQL\obj\Debug\net9.0\ref\Laboration SQL.dll

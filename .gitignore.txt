@@ -1,0 +1,7 @@
+# VS / build junk
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.cache
