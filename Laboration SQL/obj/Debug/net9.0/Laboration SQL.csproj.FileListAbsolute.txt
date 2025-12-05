@@ -36,3 +36,4 @@ D:\C#\Laboration SQL\Laboration SQL\obj\Debug\net9.0\refint\Laboration SQL.dll
 D:\C#\Laboration SQL\Laboration SQL\obj\Debug\net9.0\Laboration SQL.pdb
 D:\C#\Laboration SQL\Laboration SQL\obj\Debug\net9.0\Laboration SQL.genruntimeconfig.cache
 D:\C#\Laboration SQL\Laboration SQL\obj\Debug\net9.0\ref\Laboration SQL.dll
+D:\C#\Laboration SQL\Laboration SQL\obj\Debug\net9.0\Laboration SQL.sourcelink.json

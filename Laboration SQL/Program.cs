@@ -22,7 +22,7 @@ namespace Laboration_SQL
                 Console.WriteLine("1. Registrera dig");
                 Console.WriteLine("2. Logga in");
                 Console.WriteLine("3. Avsluta");
-                Console.Write("Ange ditt val");
+                Console.Write("Ange ditt val ");
 
                 string choice = Console.ReadLine();
 
@@ -97,7 +97,7 @@ namespace Laboration_SQL
                 using (SqlConnection connection = new SqlConnection(connectionString))
                 {
                     connection.Open();
-                    string query = "INSERT INTO Users (id, Username, Password) VALUES (@id, @Username, @Password)";
+                    string query = "INSERT INTO UserL (id, Username, Password) VALUES (@id, @Username, @Password)";
                     using (SqlCommand command = new SqlCommand(query, connection))
                     {
                         command.Parameters.AddWithValue("@id", user.id);
@@ -118,7 +118,7 @@ namespace Laboration_SQL
                 {
                     connection.Open();
 
-                    string query = "SELECT id, Username, Password FROM Users WHERE Username = @Username";
+                    string query = "SELECT id, Username, Password FROM UserL WHERE Username = @Username";
 
                     using (SqlCommand command = new SqlCommand(query, connection))
                     {
@@ -148,7 +148,7 @@ namespace Laboration_SQL
                 using (SqlConnection connection = new SqlConnection(connectionString))
                 {
                     connection.Open();
-                    string query = "DELETE FROM Users WHERE Username = @Username";
+                    string query = "DELETE FROM UserL WHERE Username = @Username";
                     using (SqlCommand command = new SqlCommand(query, connection))
                     {
                         command.Parameters.AddWithValue("@Username", username);
@@ -175,7 +175,7 @@ namespace Laboration_SQL
                 using (SqlConnection connection = new SqlConnection(connectionString))
                 {
                     connection.Open();
-                    string query = "UPDATE Users SET Password = @Password WHERE Username = @Username";
+                    string query = "UPDATE UserL SET Password = @Password WHERE Username = @Username";
                     using (SqlCommand command = new SqlCommand(query, connection))
                     {
                         command.Parameters.AddWithValue("@Password", user.Password);

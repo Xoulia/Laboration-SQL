@@ -31,7 +31,8 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAQAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
               "WhenOpened": "2025-11-19T23:46:28.859Z",
-              "IsPinned": true
+              "IsPinned": true,
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -41,7 +42,7 @@
               "RelativeDocumentMoniker": "Laboration SQL\\Program.cs",
               "ToolTip": "D:\\C#\\Laboration SQL\\Laboration SQL\\Program.cs",
               "RelativeToolTip": "Laboration SQL\\Program.cs",
-              "ViewState": "AgIAAFEAAAAAAAAAAAAAAKoAAAANAAAAAAAAAA==",
+              "ViewState": "AgIAAI8AAAAAAAAAAAA7wKQAAAAZAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-19T22:50:45.547Z",
               "EditorCaption": ""

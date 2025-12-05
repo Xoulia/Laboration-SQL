@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Laboration SQL")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0f50ae3658472b4f291847022020baa638a87ba0")]
 [assembly: System.Reflection.AssemblyProductAttribute("Laboration SQL")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Laboration SQL")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
